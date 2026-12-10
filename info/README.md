@@ -12,7 +12,3 @@ Hojas de datos de los componentes más relevantes usados en el diseño del PCB.
 | [USB4105_GCT_USB-C_drawing.pdf](USB4105_GCT_USB-C_drawing.pdf) | J1 USB-C | GCT |
 
 Los datasheets de pasivos y discretos comunes no se incluyen; sus enlaces están en el campo *Datasheet* de cada símbolo y en [la BOM](../pcb/salidas/BOM.csv).
-
-Notas sobre disponibilidad (DigiKey, noviembre 2026):
-* MPU-6050: **obsoleto**.
-* ESP32-WROOM-32D: **Not For New Designs** (reemplazo pin a pin: ESP32-WROOM-32E).
