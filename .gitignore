@@ -21,3 +21,7 @@ pcb/gerbers/*.drl
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# --- Modelos 3D de terceros (SnapMagic/TDK): su licencia no permite redistribuirlos ---
+pcb/lib/3d/*.step
+

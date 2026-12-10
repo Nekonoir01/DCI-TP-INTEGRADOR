@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "CESE_PCB")(type "KiCad")(uri "${KIPRJMOD}/lib/CESE_PCB.pretty")(options "")(descr "Huellas adaptadas para la placa CESE"))
+)
