@@ -69,9 +69,12 @@ Las pautas piden **alejarse de los valores límite**. Por eso se distinguen dos 
 
 **Excepción justificada (agujero a cobre):** JLCPCB recomienda 0,28 mm entre un agujero metalizado y una pista. Con ese valor el DRC marca 14 avisos, todos dentro de la huella del conector USB-C GCT USB4105 (J1), entre los pads VBUS/GND y los agujeros de la carcasa. Es la geometría que publica el fabricante del conector y no depende del ruteo, así que se deja el mínimo en 0,25 mm.
 
-## 5. Agujeros de montaje
+## 5. Agujero de montaje y fiducial
 
-El módulo original tiene agujeros de sujeción. Se agregó **H1**, un agujero **M2.5 sin metalizar** (huella `MountingHole:MountingHole_2.7mm_M2.5`), en (146,9; 83,2) mm. Figura en el esquemático, en el recuadro *Montaje*, y está vinculado a la huella del PCB.
+* **H1**: agujero **M2.5 sin metalizar** (huella `MountingHole:MountingHole_2.7mm_M2.5`) en (146,9; 83,2) mm, esquina superior derecha.
+* **FID1**: fiducial de **1 mm de cobre con apertura de máscara de 2 mm** (huella `Fiducial:Fiducial_1mm_Mask2mm`) en (102,5; 122,5) mm, esquina inferior izquierda. Queda en diagonal respecto de H1, a 59 mm, para que la máquina de montaje tome la referencia de posición y giro de la placa. Tiene más de 1,4 mm libres de cobre, courtyards y serigrafía.
+
+Los dos usan símbolos y huellas nativos de KiCad. Figuran en el esquemático, en el recuadro *Montaje*, y están vinculados a sus huellas del PCB.
 
 ## 6. Componentes, serigrafía y bibliotecas
 

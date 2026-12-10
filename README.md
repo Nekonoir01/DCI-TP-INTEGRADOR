@@ -6,9 +6,9 @@ Este repositorio contiene el trabajo práctico final para la asignatura de Dise�
 * Descripción: Placa basada en el módulo ESP32-WROOM-32D que lee un sensor inercial MPU-6050 (acelerómetro y giróscopo de 6 ejes) y mide el consumo y la tensión de una batería con un monitor de corriente INA219, ambos por I2C. Se alimenta desde USB-C o desde una batería, cuya tensión se eleva a 5 V con un convertidor boost TPS61023; la selección entre ambas fuentes se hace con diodos Schottky y un regulador AMS1117 genera los 3,3 V. Incluye un conversor USB-UART CH340K con circuito de auto-reset para programar el ESP32 sin pulsar botones. El objetivo es obtener un nodo portátil de medición de movimiento que reporte también el estado de su batería.
 * Cursada: OCT-NOV-DIC 2026
 
-![Esquemático](doc/esquematico_rev01.png)
+![Esquemático](doc/esquematico_rev02.png)
 
-![Vista 3D de la placa (cara superior)](doc/pcb_3d_superior.png)
+![Vista 3D de la placa (cara superior)](doc/pcb_3d_superior_rev02.png)
 
 ## Licencia de este trabajo ##
 Este trabajo se distribuye bajo la licencia de hardware abierto **CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0)**.
