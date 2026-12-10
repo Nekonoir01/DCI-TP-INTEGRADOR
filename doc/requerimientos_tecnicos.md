@@ -89,8 +89,3 @@ El módulo original tiene agujeros de sujeción. Se agregó **H1**, un agujero *
 |---|---|
 | DRC con paridad esquemático-PCB y zonas rellenadas | 0 pistas sin conectar; 2 avisos: la huella propia del ESP32 difiere de la de la biblioteca (modificación intencional) y una superposición de serigrafía |
 | ERC | 0 errores, 0 advertencias |
-
-**Correcciones del ERC:**
-* El símbolo +5V estaba corrido respecto de su cable; se lo movió al extremo correcto.
-* El PWR_FLAG que estaba en VBOOST se quitó, porque la salida VOUT del TPS61023 ya alimenta ese nodo. Se lo trasladó a VBAT, que se alimenta desde la batería a través de la resistencia shunt R9.
-* Se agregó un PWR_FLAG en +5V, porque ese nodo se alimenta a través de los diodos D1 y D2, que para el ERC no cuentan como fuente.
