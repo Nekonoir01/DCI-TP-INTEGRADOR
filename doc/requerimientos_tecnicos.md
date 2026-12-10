@@ -58,7 +58,7 @@ Las pautas piden **alejarse de los valores límite**. Por eso se distinguen dos 
 
 | Regla | Mínimo DRC | Valor de diseño usado | Margen sobre el límite común |
 |---|---|---|---|
-| Ancho de pista | 0,20 mm | 0,20 mm señal, 0,28 mm alimentación | +31 % |
+| Ancho de pista | 0,20 mm | 0,20 mm en señales; en alimentación, el mayor ancho que entra en cada tramo (ver abajo) | +31 % |
 | Separación | 0,16 mm | 0,20 mm (0,22 mm en zonas) | +31 % |
 | Vía (diámetro / agujero) | 0,55 / 0,30 mm | 0,70 / 0,35 mm | agujero +38 % |
 | Anillo de vía | 0,13 mm | 0,175 mm | +38 % |
@@ -67,6 +67,19 @@ Las pautas piden **alejarse de los valores límite**. Por eso se distinguen dos 
 | Agujero a agujero | 0,45 mm | — | = límite de JLCPCB |
 | Texto de serigrafía | 1,0 mm alto / 0,15 mm trazo | — | = límite |
 
+**Anchos de las pistas de alimentación.** Cada tramo se llevó al mayor ancho que entra sin violar las separaciones. Los estrechamientos quedan cerca de pads pequeños o entre componentes muy juntos.
+
+| Red | Ancho objetivo | Resultado |
+|---|---|---|
+| +3.3V, recorrido principal de U5 (AMS1117) a U1 (ESP32) | 0,7 mm | 31,7 mm a 0,7 mm y 7,2 mm a 0,3 mm. Los ramales a cargas chicas quedan en 0,2 mm |
+| VBUS | 0,6 mm | 10,3 mm a 0,6 mm; el resto entre 0,3 y 0,5 mm |
+| +5V | 0,6 mm | 11,5 mm a 0,6 mm; el resto entre 0,3 y 0,5 mm |
+| BAT_IN | 0,6 mm | 5,1 mm a 0,6 mm; el resto entre 0,3 y 0,5 mm |
+| VBAT | 0,5 mm | 7,9 mm a 0,5 mm; el resto entre 0,25 y 0,4 mm |
+| VBOOST | 0,5 mm | 15,6 mm a 0,5 mm; el resto entre 0,3 y 0,4 mm |
+| Nodo SW (U6–L1) | 0,6 mm | 1,7 mm a 0,4 mm y 2,3 mm entre 0,2 y 0,3 mm, por los pads de 0,5 mm de paso del TPS61023 |
+
+El nodo SW conviene acortarlo acercando L1 a U6, como recomienda TI, para reducir el área del nodo conmutado. Eso implica mover L1 y re-rutear a mano.
 **Excepción justificada (agujero a cobre):** JLCPCB recomienda 0,28 mm entre un agujero metalizado y una pista. Con ese valor el DRC marca 14 avisos, todos dentro de la huella del conector USB-C GCT USB4105 (J1), entre los pads VBUS/GND y los agujeros de la carcasa. Es la geometría que publica el fabricante del conector y no depende del ruteo, así que se deja el mínimo en 0,25 mm.
 
 ## 5. Agujero de montaje y fiducial

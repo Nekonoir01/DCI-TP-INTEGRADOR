@@ -8,7 +8,7 @@ Este repositorio contiene el trabajo práctico final para la asignatura de Dise�
 
 ![Esquemático](doc/esquematico_rev02.png)
 
-![Vista 3D de la placa (cara superior)](doc/pcb_3d_superior_rev02.png)
+![Vista 3D de la placa (cara superior)](doc/pcb_3d_superior_rev03.png)
 
 ## Licencia de este trabajo ##
 Este trabajo se distribuye bajo la licencia de hardware abierto **CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0)**.
